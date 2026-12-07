@@ -1,5 +1,5 @@
 {
-  "name": "M-Social Flutter v1",
+  "name": "M-Social Flutter v2",
   "icon": "rocket",
   "extensions": [
     { "id": "dart-code.dart-code", "displayName": "Dart" },

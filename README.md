@@ -6,11 +6,11 @@
 | Профиль | Файл | Ответственный |
 |---|---|---|
 | React | `dist/M-Social React v2.code-profile` | фронтенд-клуб |
-| React Native (Expo) | `dist/M-Social React Native v1.code-profile` | фронтенд-клуб |
-| Vue | `dist/M-Social Vue v1.code-profile` | фронтенд-клуб |
-| Svelte | `dist/M-Social Svelte v1.code-profile` | фронтенд-клуб |
-| Angular | `dist/M-Social Angular v1.code-profile` | фронтенд-клуб |
-| Flutter | `dist/M-Social Flutter v1.code-profile` | фронтенд-клуб |
+| React Native (Expo) | `dist/M-Social React Native v2.code-profile` | фронтенд-клуб |
+| Vue | `dist/M-Social Vue v2.code-profile` | фронтенд-клуб |
+| Svelte | `dist/M-Social Svelte v2.code-profile` | фронтенд-клуб |
+| Angular | `dist/M-Social Angular v2.code-profile` | фронтенд-клуб |
+| Flutter | `dist/M-Social Flutter v2.code-profile` | фронтенд-клуб |
 
 ## Установка
 
@@ -50,7 +50,7 @@ src/
   shared/                 — для ВСЕХ стеков (включая Flutter)
     base.settings.jsonc   — formatOnSave, linkedEditing, compactFolders
     file-nesting.jsonc    — снимок конфига antfu (обновляется расширением antfu.file-nesting)
-    extensions.json       — EditorConfig, Code Spell Checker, File Nesting
+    extensions.json       — EditorConfig, Code Spell Checker, File Nesting, @env-spec (varlock)
   layers/
     web/                  — слой для JS/TS-стеков: ESLint, Prettier, Oxc, Pretty TS Errors, автофиксы, js/ts-настройки
   react/ react-native/ vue/ svelte/ angular/ flutter/
