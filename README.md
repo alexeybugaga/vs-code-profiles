@@ -5,7 +5,7 @@
 
 | Профиль | Файл | Ответственный |
 |---|---|---|
-| React | `dist/M-Social React v1.code-profile` | фронтенд-клуб |
+| React | `dist/M-Social React v2.code-profile` | фронтенд-клуб |
 | React Native (Expo) | `dist/M-Social React Native v1.code-profile` | фронтенд-клуб |
 | Vue | `dist/M-Social Vue v1.code-profile` | фронтенд-клуб |
 | Svelte | `dist/M-Social Svelte v1.code-profile` | фронтенд-клуб |
